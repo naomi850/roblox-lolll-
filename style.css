@@ -1,0 +1,117 @@
+/* --- Estilos Globales --- */
+body {
+    background-color: #d8b4fe; /* Fondo Lila Claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    /* Fuente que recuerda al pixel art */
+    font-family: 'Courier New', Courier, monospace;
+    overflow: hidden; /* Importante para el botón 'NO' */
+}
+
+/* Contenedor principal */
+.container {
+    padding: 20px;
+}
+
+/* --- La Ventana Retro (Lila Profundo) --- */
+.letter-window {
+    background-color: #f3e8ff; /* Interior de la ventana más claro */
+    border: 4px solid #7c3aed; /* Borde Morado Intenso */
+    /* Efecto de sombra sólida para estilo retro */
+    box-shadow: 10px 10px 0px #5b21b6;
+    width: 380px;
+    padding: 0; /* Quitamos padding aquí para que la cabecera llegue al borde */
+    text-align: center;
+    image-rendering: pixelated; /* Ayuda a que los bordes parezcan píxeles */
+}
+
+/* Barra de Título (Morado Intenso) */
+.window-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #7c3aed; /* Fondo Morado Intenso */
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-bottom: 4px solid #5b21b6;
+}
+
+.header-text {
+    font-size: 0.9rem;
+}
+
+.controls {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+/* --- Contenido de la Ventana --- */
+.content {
+    padding: 20px;
+}
+
+.retro-icons {
+    font-size: 1.5rem;
+    color: #c084fc; /* Lila Intermedio */
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 1.3rem;
+    color: #4c1d95; /* Morado Muy Oscuro */
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* Espaciador para donde iría el gatito (lo hace más ordenado) */
+.spacer {
+    height: 120px; /* Altura del gatito original */
+}
+
+/* --- Los Botones Estilo Retro --- */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Espacio entre botones */
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 30px;
+    border: 3px solid #7c3aed; /* Borde Morado Intenso */
+    background-color: white;
+    color: #4c1d95; /* Texto Morado Muy Oscuro */
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1rem;
+    /* Efecto de sombra 3D retro */
+    box-shadow: 4px 4px 0px #5b21b6;
+    transition: all 0.1s ease-in-out;
+}
+
+/* Efecto al pasar el mouse por encima */
+.btn:hover {
+    background-color: #f3e8ff;
+    box-shadow: 2px 2px 0px #5b21b6;
+    transform: translate(2px, 2px); /* Mueve el botón para simular pulsación */
+}
+
+/* Estilo específico para el botón YES */
+.yes-btn {
+    color: #16a34a; /* Texto verde para el YES */
+    border-color: #16a34a;
+    box-shadow: 4px 4px 0px #15803d;
+}
+
+.yes-btn:hover {
+    color: white;
+    background-color: #16a34a;
+    box-shadow: 2px 2px 0px #15803d;
+}
+
+/* --- Reemplaza '.spacer' con esto --- */
+
